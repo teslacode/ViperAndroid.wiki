@@ -13,3 +13,18 @@ We treat this as business logic. In interactor we expect how we call the api, ho
 
 4. Router
 We treat this as bridge between screen. In router we expect how we open the another screen.
+
+## Download
+```gradle
+repositories {
+    maven {
+        url 'https://dl.bintray.com/adef145/teslacode/'
+    }
+}
+
+...
+
+dependencies {
+    compile 'com.teslacode.viper:viper:0.5.1'
+}
+```
